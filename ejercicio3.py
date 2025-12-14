@@ -1,4 +1,3 @@
-
 salario_base = float(input("Salario base: "))
 horas_extras = float(input("Horas extras: "))
 pago_hora_extra = float(input("Pago por hora extra: "))
